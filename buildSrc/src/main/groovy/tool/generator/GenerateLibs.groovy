@@ -21,7 +21,8 @@ class GenerateLibs extends DefaultTask {
 //        'include/ImGuiColorTextEdit',
 //        'include/ImGuiFileDialog',
         'include/imgui_club/imgui_memory_editor',
-        'include/imgui-knobs'
+        'include/imgui-knobs',
+        'include/imndslider'
     ]
 
     @Internal
