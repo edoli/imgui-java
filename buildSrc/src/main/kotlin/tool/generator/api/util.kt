@@ -147,6 +147,10 @@ fun findDefaultsCombinations(method: CtMethod<*>): List<IntArray> {
     }
 
     fun concatNextParam0(combinations: MutableList<IntArray>, idx0: Int, idxN: Int) {
+        if (idxN >= method.parameters.size) {
+            return
+        }
+
         val p1 = method.parameters[idx0]
         val p2 = method.parameters[idxN]
         if (p1.type.simpleName != p2.type.simpleName) {
